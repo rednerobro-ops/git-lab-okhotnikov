@@ -1,11 +1,37 @@
+# Python
 __pycache__/
+*.py[cod]
+*.pyo
+*.pyd
 .venv/
-node_modules/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# IDE и редакторы
 .idea/
 .vscode/
-*.exe
-*.pyc
+*.swp
+
+# Node.js
+node_modules/
+
+# Временные файлы Office
 ~$*
+*.tmp
+
+# Архивы
 *.zip
 *.rar
 *.7z
+*.tar.gz
+
+# Исполняемые файлы
+*.exe
+*.dll
+
+# Системные файлы
+Thumbs.db
+desktop.ini
+.DS_Store
