@@ -61,8 +61,8 @@ git-lab-okhotnikov/
 
 Сертификаты о прохождении онлайн-курсов по Git и GitHub хранятся в папке [certificates/](certificates/):
 
-- «Системы контроля версий (Git)» — сертификат `certificates/course-1.pdf` (будет добавлен после получения);
-- «Основы Git и GitHub» — сертификат `certificates/course-2.pdf` (будет добавлен после получения).
+- «Основы Git и GitHub» (Stepik, 30.12.2026) — [certificates/course-1.pdf](certificates/course-1.pdf);
+- «Система контроля версий. Git/Gitlab» (Stepik, курс пройден на 100%, 65/65 баллов) — [certificates/course-2.png](certificates/course-2.png).
 
 ## Лицензия
 
