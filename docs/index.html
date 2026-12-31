@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Охотников Иван — git-lab-okhotnikov</title>
+<style>
+  :root {
+    --ink: #1f2937;
+    --muted: #5b6472;
+    --line: #e2e8f0;
+    --accent: #2563eb;
+    --accent-soft: #eef4ff;
+    --bg: #f6f8fb;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.55;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  header.hero {
+    background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%);
+    color: #fff;
+    padding: 56px 0 48px;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #bfdbfe;
+    margin-bottom: 14px;
+  }
+  h1 { margin: 0 0 8px; font-size: 34px; line-height: 1.2; }
+  .subtitle { margin: 0 0 18px; font-size: 18px; color: #dbeafe; }
+  .meta { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; }
+  .meta li {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 14px;
+  }
+  .hero-links { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero-links a {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    background: #fff;
+    color: #1e3a8a;
+  }
+  .hero-links a.ghost {
+    background: transparent;
+    color: #dbeafe;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+  }
+  main { padding: 40px 0 24px; }
+  section { margin-bottom: 34px; }
+  h2 { font-size: 22px; margin: 0 0 6px; }
+  .section-note { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  a.card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 18px 16px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  }
+  a.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    border-color: #bfdbfe;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 3px 8px;
+    margin-bottom: 10px;
+  }
+  a.card h3 { margin: 0 0 6px; font-size: 17px; }
+  a.card p { margin: 0; font-size: 14px; color: var(--muted); }
+  .links { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .links li {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    align-items: baseline;
+  }
+  .links .name { font-weight: 600; }
+  .links .status { color: var(--muted); font-size: 14px; }
+  .links a { color: var(--accent); text-decoration: none; font-size: 14px; }
+  .links a:hover { text-decoration: underline; }
+  .note {
+    background: var(--accent-soft);
+    border: 1px solid #cfe0ff;
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 14px;
+    color: #1e3a8a;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 13px;
+    padding: 18px 0 28px;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  @media (max-width: 560px) {
+    h1 { font-size: 27px; }
+    header.hero { padding: 40px 0 34px; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Учебный репозиторий по Git и GitHub</span>
+    <h1>Охотников Иван Григорьевич</h1>
+    <p class="subtitle">Группа ФМ-12-26 · Информационные технологии и программирование</p>
+    <ul class="meta">
+      <li>ЧГУ им. И.Н. Ульянова</li>
+      <li>Факультет прикладной математики, физики и информационных технологий</li>
+      <li>2026 год</li>
+    </ul>
+    <div class="hero-links">
+      <a href="https://github.com/rednerobro-ops/git-lab-okhotnikov">Репозиторий на GitHub</a>
+      <a class="ghost" href="https://github.com/rednerobro-ops/git-lab-okhotnikov#readme">README проекта</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="informatics">
+    <h2>Работы по информатике</h2>
+    <p class="section-note">Лабораторные работы по Microsoft Word, выполненные по варианту 2. В каждой папке — отчёт и README с целью работы и инструкцией по проверке.</p>
+    <div class="cards">
+      <a class="card" href="https://github.com/rednerobro-ops/git-lab-okhotnikov/tree/main/informatics/labs/src/lab2">
+        <span class="tag">Лабораторная 2</span>
+        <h3>Расширенные функции текстового редактора</h3>
+        <p>Реферат «Python в сфере создания приложений»: структура разделов, стили, сноски, таблица и рисунок с подписями, приложение.</p>
+      </a>
+      <a class="card" href="https://github.com/rednerobro-ops/git-lab-okhotnikov/tree/main/informatics/labs/src/lab3">
+        <span class="tag">Лабораторная 3</span>
+        <h3>Редактирование математических текстов и формул</h3>
+        <p>Формулы варианта 2 в редакторе формул Word: математический анализ и электротехника, оглавление и перекрёстные ссылки.</p>
+      </a>
+      <a class="card" href="https://github.com/rednerobro-ops/git-lab-okhotnikov/tree/main/informatics/labs/src/lab4">
+        <span class="tag">Лабораторная 4</span>
+        <h3>Создание и форматирование таблиц</h3>
+        <p>Девять таблиц: расписание, сравнение смартфонов, меню кафе, диаграмма, расчёты энергопотребления, форма заявки.</p>
+      </a>
+    </div>
+  </section>
+
+  <section id="programming">
+    <h2>Работы по программированию</h2>
+    <p class="section-note">Программы на Python 3 по варианту 31. В каждой папке — исходный код, README, пример выполнения и автоматическая проверка.</p>
+    <div class="cards">
+      <a class="card" href="https://github.com/rednerobro-ops/git-lab-okhotnikov/tree/main/programming/lab2">
+        <span class="tag">Лабораторная 2</span>
+        <h3>Линейные алгоритмы</h3>
+        <p>Прямоугольный треугольник: катет и радиусы окружностей; количество полных килобайтов в размере файла.</p>
+      </a>
+      <a class="card" href="https://github.com/rednerobro-ops/git-lab-okhotnikov/tree/main/programming/lab3">
+        <span class="tag">Лабораторная 3</span>
+        <h3>Ветвления</h3>
+        <p>Ориентация локатора после двух команд и вычисление кусочно-заданной функции с обработкой ошибок ввода.</p>
+      </a>
+      <a class="card" href="https://github.com/rednerobro-ops/git-lab-okhotnikov/tree/main/programming/lab6">
+        <span class="tag">Лабораторная 6</span>
+        <h3>Табулирование функций</h3>
+        <p>Таблица значений функции y = x² − sin x на отрезке [0.2; 3.1] циклами for и while с проверкой совпадения результатов.</p>
+      </a>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2>Сертификаты о прохождении курсов</h2>
+    <p class="section-note">Сертификаты двух онлайн-курсов по Git и GitHub.</p>
+    <ul class="links">
+      <li>
+        <span class="name">«Системы контроля версий (Git)»</span>
+        <span class="status">— будет добавлен в <a href="https://github.com/rednerobro-ops/git-lab-okhotnikov/tree/main/certificates">certificates/</a> как course-1.pdf</span>
+      </li>
+      <li>
+        <span class="name">«Основы Git и GitHub»</span>
+        <span class="status">— будет добавлен в <a href="https://github.com/rednerobro-ops/git-lab-okhotnikov/tree/main/certificates">certificates/</a> как course-2.pdf</span>
+      </li>
+    </ul>
+  </section>
+
+  <p class="note">
+    Репозиторий ведётся с помощью Git: осмысленные коммиты по соглашению «тип(область): суть», отдельные ветки,
+    Pull Request с закрытием Issue, разрешённый конфликт слияния и тег итоговой версии v1.0.
+  </p>
+</main>
+
+<footer>
+  <div class="wrap">
+    Страница опубликована через GitHub Pages ·
+    <a href="https://github.com/rednerobro-ops/git-lab-okhotnikov">github.com/rednerobro-ops/git-lab-okhotnikov</a>
+  </div>
+</footer>
+</body>
+</html>
